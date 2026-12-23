@@ -1,0 +1,31 @@
+# DSA Pattern Recognition – Mind Map
+
+> DSA pattern recognition mind map: read the cue in a question and pick the right pattern. 16 topics with flashcards, a quiz and LeetCode practice questions.
+
+- URL: https://priynshuchouhn.github.io/dsa-pattern-mindmap/
+- Author: Priyanshu Chouhan
+- Free to use, no sign-up. Progress is saved in the visitor's browser.
+
+## Topics
+
+- [Two Pointer](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#two-pointer)
+- [Sliding Window](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#sliding-window)
+- [Array decision tree](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#array-decision-tree)
+- [HashMap](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#hashmap)
+- [Searching](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#searching)
+- [Stack](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#stack)
+- [Linked List](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#linked-list)
+- [Tree](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#tree)
+- [Backtracking](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#backtracking)
+- [Divide & Conquer](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#divide-conquer)
+- [Graph](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#graph)
+- [Heap](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#heap)
+- [Trie](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#trie)
+- [Dynamic Programming](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#dynamic-programming)
+- [Greedy](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#greedy)
+- [Sorting](https://priynshuchouhn.github.io/dsa-pattern-mindmap/#sorting)
+
+## Related pages
+
+- [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): Free DSA pattern sheet: 620 LeetCode questions grouped under 127 patterns and 16 data structures, with LeetCode sync, spaced revision and streaks.
+- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Interactive DSA quick revision guide: 20 topics from arrays to dynamic programming with Java code, Big-O tables, flashcards, quizzes and LeetCode practice.
