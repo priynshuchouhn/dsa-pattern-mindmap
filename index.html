@@ -1088,6 +1088,14 @@ $("#t-hide").onclick = () => {
   b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
   b.querySelector("span").textContent = on ? "Show answers" : "Hide answers";
 };
+
+// ---------- deep links: index.html#two-pointer opens that topic (used by the DSA sheet) ----------
+function openFromHash() {
+  let want = ""; try { want = decodeURIComponent(location.hash.slice(1)); } catch {}
+  const i = want ? MAP.kids.findIndex(k => slug(k.t) === want) : -1, li = tree.querySelectorAll("li.topic")[i];
+  if (li && !li.classList.contains("open")) toggle(li, 1);
+}
+addEventListener("hashchange", openFromHash); openFromHash();
 </script>
 </body>
 </html>
