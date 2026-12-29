@@ -27,5 +27,5 @@
 
 ## Related pages
 
-- [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): Free DSA pattern sheet: 620 LeetCode questions grouped under 127 patterns and 16 data structures, with LeetCode sync, spaced revision and streaks.
-- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Interactive DSA quick revision guide: 20 topics from arrays to dynamic programming with Java code, Big-O tables, flashcards, quizzes and LeetCode practice.
+- [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): Free DSA pattern sheet: 667 LeetCode questions grouped under 136 patterns and 18 data structures, with LeetCode sync, spaced revision and streaks.
+- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Interactive DSA quick revision guide: 25 topics from arrays to dynamic programming with Java code, Big-O tables, flashcards, quizzes and LeetCode practice.
