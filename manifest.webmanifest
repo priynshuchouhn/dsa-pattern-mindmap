@@ -1,0 +1,37 @@
+{
+  "name": "DSA Pattern Recognition – Mind Map",
+  "short_name": "DSA Pattern Recognition – Mind Map",
+  "id": "/dsa-pattern-mindmap/",
+  "start_url": "/dsa-pattern-mindmap/",
+  "scope": "/dsa-pattern-mindmap/",
+  "display": "standalone",
+  "background_color": "#eef3fb",
+  "theme_color": "#1c4fd1",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
